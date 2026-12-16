@@ -1,0 +1,5 @@
+DirectoryIndex index.php
+RewriteEngine On
+RewriteRule ^robots\.txt$ seo.php [L]
+RewriteRule ^sitemap\.xml$ seo.php?type=sitemap [L]
+

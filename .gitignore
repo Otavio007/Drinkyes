@@ -1,0 +1,5 @@
+/app/config.php
+/app/*.sqlite*
+/app/*.tmp
+/app/*.b64
+
