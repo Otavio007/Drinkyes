@@ -1,4 +1,18 @@
-# Drinkyes
+# Drinkyes | Site institucional
+
+A versão web usa React Native Web, React e Vite. Node 22.12+ ou 24. Rode `npm ci`, `npm run dev`. Para validar a publicação, rode `npm run build` e `npm run preview`.
+
+Na Vercel, importe Otavio007/Drinkyes na raiz com a branch main. O vercel.json define o build e a saída dist. Não use public como raiz. A página é pré-renderizada e depois hidratada pelo React. A aplicação não exige PHP, banco ou variáveis de ambiente.
+
+- src/data.js contém o WhatsApp, kits e avaliações. Adicione avaliações autorizadas com name, comment e rating (inteiro de 1 a 5). A seção fica oculta enquanto estiver vazia.
+- src/App.jsx contém catálogo e avaliações. src/Quote.jsx monta o orçamento e abre o WhatsApp sem salvar dados no servidor.
+- src/Home.jsx contém as seções institucionais. static/assets contém as imagens.
+- O alias react-native aponta para react-native-web. Formulários HTML, navegação, imagens e SEO usam recursos do navegador. Esta é uma aplicação web, sem empacotamento Android ou iOS.
+
+## Versão PHP anterior
+Mantida separadamente em app e public. O painel, o banco e as configurações de métricas dessa versão não alimentam a página na Vercel. O arquivo Abrir-Drinkyes.cmd inicia a versão PHP anterior.
+
+
 
 Site institucional e painel em PHP 8.2+ com PDO, GD, WebP e mbstring. Configure a raiz pública do servidor para a pasta public. A pasta app fica fora dela.
 

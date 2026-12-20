@@ -3,3 +3,10 @@
 /app/*.tmp
 /app/*.b64
 
+
+/node_modules/
+/dist/
+/build-server/
+/.vercel/
+/app/capture/
+.env*
