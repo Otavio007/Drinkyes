@@ -30,16 +30,7 @@
   object-fit: contain;
   min-height: 0;
   min-width: 0;
-  filter: var(--logo-mask) drop-shadow(0 2px 3px rgb(41 32 19 / 20%));
-}
-.client .light-logo {
-  --logo-mask: url("#client-paper");
-}
-.client .dark-logo {
-  --logo-mask: drop-shadow(0 0 1px rgb(35 28 22 / 90%)) drop-shadow(0 1px 2px rgb(35 28 22 / 55%));
-}
-.client .eco-logo {
-  --logo-mask: url("#client-ink") drop-shadow(0 0 1px rgb(35 28 22 / 95%)) drop-shadow(0 1px 2px rgb(35 28 22 / 55%));
+  filter: drop-shadow(0 2px 3px rgb(41 32 19 / 20%));
 }
 @keyframes clients-slide {
   0%,
