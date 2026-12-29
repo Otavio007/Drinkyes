@@ -16,6 +16,6 @@ const html = fs
     '<div id="root"></div>',
     () => '<div id="root">' + markup + "</div>",
   );
-if (!html.includes("Vinhos e celebrações") || !html.includes("Quem somos"))
+if (!html.includes("Nossos principais clientes") || !html.includes("Quem somos"))
   throw Error("Pré-renderização incompleta");
 fs.writeFileSync(file, html);

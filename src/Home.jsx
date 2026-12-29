@@ -12,7 +12,7 @@ export function Header() {
           <a href="#quem-somos">Quem somos</a>
           <a href="#ofertas">O que oferecemos</a>
           <a href="#processo">Como funciona</a>
-          <a href="#kits">Kits</a>
+          <a href="#clientes">Clientes</a>
           <a href="#duvidas">Dúvidas</a>
         </nav>
         <a className="button" href="#orcamento">
@@ -38,8 +38,8 @@ export function Presentation() {
           <a className="button" href="#orcamento">
             Solicitar orçamento ↗
           </a>{" "}
-          <a className="under" href="#kits">
-            Explorar os kits ↓
+          <a className="under" href="#clientes">
+            Conhecer nossos clientes ↓
           </a>
         </div>
         <img
