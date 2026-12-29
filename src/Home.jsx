@@ -25,29 +25,18 @@ export function Header() {
 export function Presentation() {
   return (
     <>
-      <section className="hero">
-        <div>
-          <p className="eyebrow">Drinkyes · Presentes corporativos</p>
-          <h1>
-            Presentes que levam a sua <em>marca mais longe.</em>
-          </h1>
-          <p>
-            Kits de bebidas personalizados para empresas. De Americana, São
-            Paulo, para clientes, equipes e parceiros em todo o Brasil.
-          </p>
-          <a className="button" href="#orcamento">
-            Solicitar orçamento ↗
-          </a>{" "}
-          <a className="under" href="#clientes">
-            Conhecer nossos clientes ↓
-          </a>
-        </div>
-        <img
-          src="/assets/wine.webp"
-          alt="Kit corporativo Drinkyes em embalagem de presente"
-          fetchPriority="high"
-        />
-      </section>
+      <h1 style={{ margin: 0 }}>
+        <a href="#orcamento" style={{ display: "block" }}>
+          <img
+            src="/assets/kit-cafe.webp"
+            alt="Kit Café personalizado com sua marca — solicitar orçamento"
+            width="1920"
+            height="800"
+            style={{ display: "block", width: "100%", height: "auto" }}
+            fetchPriority="high"
+          />
+        </a>
+      </h1>
       <section className="wrap introduction" id="quem-somos">
         <div className="intro-copy">
           <h2>Quem somos</h2>
