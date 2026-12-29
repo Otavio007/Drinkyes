@@ -25,7 +25,7 @@ export function Header() {
 export function Presentation() {
   return (
     <>
-      <h1 style={{ margin: 0 }}>
+      <h1 style={{ margin: 0, width: "100%", maxWidth: "none" }}>
         <a href="#orcamento" style={{ display: "block" }}>
           <picture style={{ display: "block" }}>
             <source
