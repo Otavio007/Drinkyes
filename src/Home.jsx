@@ -1,3 +1,4 @@
+import Banners from "./Banners";
 import React from "react";
 import { whatsapp } from "./data";
 export function Header() {
@@ -25,26 +26,7 @@ export function Header() {
 export function Presentation() {
   return (
     <>
-      <h1 style={{ margin: 0, width: "100%", maxWidth: "none" }}>
-        <a href="#orcamento" style={{ display: "block" }}>
-          <picture style={{ display: "block" }}>
-            <source
-              media="(max-width: 767px)"
-              srcSet="/assets/kit-cafe-mobile.webp"
-              width="1080"
-              height="1350"
-            />
-            <img
-              src="/assets/kit-cafe.webp"
-              alt="Kit Café personalizado com sua marca — solicitar orçamento"
-              width="1920"
-              height="800"
-              style={{ display: "block", width: "100%", height: "auto" }}
-              fetchPriority="high"
-            />
-          </picture>
-        </a>
-      </h1>
+      <Banners />
       <section className="wrap introduction" id="quem-somos">
         <div className="intro-copy">
           <h2>Quem somos</h2>

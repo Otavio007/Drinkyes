@@ -1,0 +1,79 @@
+.banners {
+  position: relative;
+  width: 100%;
+  background: #080604;
+  aspect-ratio: 12/5;
+}
+.banners h1 {
+  margin: 0;
+  max-width: none;
+}
+.banners a,
+.banners picture,
+.banners img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.banners picture {
+  transition: opacity 0.6s;
+  pointer-events: none;
+}
+.banners picture[aria-hidden="true"] {
+  opacity: 0;
+}
+.banner-dots {
+  position: absolute;
+  bottom: 1%;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+}
+.banner-dots button,
+.banner-dots button:hover {
+  display: grid;
+  place-items: center;
+  padding: 0;
+  width: 36px;
+  height: 36px;
+  background: transparent;
+}
+.banner-dots button::before {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border: 1px solid white;
+  border-radius: 50%;
+  box-shadow: 0 1px 4px #000;
+}
+.banner-dots button[aria-pressed="true"]::before {
+  background: #f5c677;
+  border-color: #f5c677;
+}
+@media (max-width: 767px) {
+  .banners {
+    aspect-ratio: 4/5;
+  }
+  /* Reorganiza a arte horizontal em duas faixas, título e produto. */
+  .banner-split::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 55% 0;
+    background: var(--art) 7.8% 53% / 220% auto no-repeat;
+    mask-image: linear-gradient(black 75%, transparent);
+  }
+  .banner-split img {
+    top: auto;
+    height: 56%;
+    object-fit: cover;
+    object-position: right;
+    mask-image: linear-gradient(transparent, black 5%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .banners picture {
+    transition: none;
+  }
+}
