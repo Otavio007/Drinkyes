@@ -16,7 +16,7 @@ export default function Clients() {
       className="wrap clients"
       aria-labelledby="clients-title"
     >
-      <h2 id="clients-title">Nossos principais clientes</h2>
+      <h2 id="clients-title">Quem já escolheu a Drinkyes</h2>
       <div className="clients-window">
         <div className="clients-track">
           {clients.concat(clients.slice(0, 4)).map(([file, name], i) => (
