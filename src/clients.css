@@ -1,25 +1,5 @@
-.clients-heading {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  margin-bottom: 28px;
-}
-.clients-heading h2 {
-  margin: 0;
-}
-.clients-heading button {
-  flex: none;
-  border-radius: 50%;
-  width: 44px;
-  height: 44px;
-  background: transparent;
-  color: #514227;
-  border: 1px solid #baab8d;
-  padding: 0;
-}
-.clients-heading button:hover {
-  background: #eae4d7;
+.clients h2 {
+  margin: 0 0 28px;
 }
 .clients-window {
   overflow: hidden;
@@ -95,7 +75,6 @@
   .clients-track {
     animation: none;
   }
-  .clients-heading button,
   .client[aria-hidden="true"] {
     display: none;
   }

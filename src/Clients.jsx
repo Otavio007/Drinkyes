@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React from "react";
 import "./clients.css";
 
 const clients = [
@@ -10,7 +10,6 @@ const clients = [
 ];
 
 export default function Clients() {
-  const [paused, setPaused] = useState(false);
   return (
     <section
       id="clientes"
@@ -28,23 +27,9 @@ export default function Clients() {
           </filter>
         </defs>
       </svg>
-      <div className="clients-heading">
-        <h2 id="clients-title">Nossos principais clientes</h2>
-        <button
-          type="button"
-          onClick={() => setPaused(!paused)}
-          aria-label={
-            paused ? "Retomar rotação das logos" : "Pausar rotação das logos"
-          }
-        >
-          {paused ? "▶" : "Ⅱ"}
-        </button>
-      </div>
+      <h2 id="clients-title">Nossos principais clientes</h2>
       <div className="clients-window">
-        <div
-          className="clients-track"
-          style={{ animationPlayState: paused ? "paused" : "running" }}
-        >
+        <div className="clients-track">
           {clients.concat(clients.slice(0, 4)).map(([file, name, tone], i) => (
             <div
               className="client"
