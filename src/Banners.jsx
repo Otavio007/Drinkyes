@@ -7,7 +7,11 @@ const banners = [
     src: "/assets/kit-cafe.webp",
     mobile: "/assets/kit-cafe-mobile.webp",
   },
-  { name: "Kit Vinho", src: "/assets/kit-vinho.webp" },
+  {
+    name: "Kit Vinho",
+    src: "/assets/kit-vinho.webp",
+    mobile: "/assets/kit-vinho-mobile.webp",
+  },
 ];
 
 export default function Banners() {
@@ -39,12 +43,7 @@ export default function Banners() {
           }
         >
           {banners.map(({ name, src, mobile }, i) => (
-            <picture
-              key={src}
-              aria-hidden={active !== i}
-              className={mobile ? "" : "banner-split"}
-              style={mobile ? undefined : { "--art": "url(" + src + ")" }}
-            >
+            <picture key={src} aria-hidden={active !== i}>
               {mobile && (
                 <source
                   media="(max-width: 767px)"

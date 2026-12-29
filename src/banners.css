@@ -56,21 +56,6 @@
   .banners {
     aspect-ratio: 4/5;
   }
-  /* Reorganiza a arte horizontal em duas faixas, título e produto. */
-  .banner-split::before {
-    content: "";
-    position: absolute;
-    inset: 0 0 55% 0;
-    background: var(--art) 7.8% 53% / 220% auto no-repeat;
-    mask-image: linear-gradient(black 75%, transparent);
-  }
-  .banner-split img {
-    top: auto;
-    height: 56%;
-    object-fit: cover;
-    object-position: right;
-    mask-image: linear-gradient(transparent, black 5%);
-  }
 }
 @media (prefers-reduced-motion: reduce) {
   .banners picture {
