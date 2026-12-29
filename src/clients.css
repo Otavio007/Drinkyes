@@ -8,7 +8,7 @@
 .clients-track {
   display: flex;
   width: 25%;
-  animation: clients-slide 20s ease-in-out infinite;
+  animation: clients-slide 24s ease-in-out infinite;
 }
 .client {
   flex: 0 0 100%;
@@ -34,29 +34,13 @@
   filter: drop-shadow(0 2px 3px rgb(41 32 19 / 20%));
 }
 @keyframes clients-slide {
-  0%,
-  16% {
-    transform: translateX(0);
-  }
-  20%,
-  36% {
-    transform: translateX(-100%);
-  }
-  40%,
-  56% {
-    transform: translateX(-200%);
-  }
-  60%,
-  76% {
-    transform: translateX(-300%);
-  }
-  80%,
-  96% {
-    transform: translateX(-400%);
-  }
-  100% {
-    transform: translateX(-500%);
-  }
+  0%, 13.333% { transform: translateX(0); }
+  16.667%, 30% { transform: translateX(-100%); }
+  33.333%, 46.667% { transform: translateX(-200%); }
+  50%, 63.333% { transform: translateX(-300%); }
+  66.667%, 80% { transform: translateX(-400%); }
+  83.333%, 96.667% { transform: translateX(-500%); }
+  100% { transform: translateX(-600%); }
 }
 @media (max-width: 800px) {
   .clients-track {

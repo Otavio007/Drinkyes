@@ -4,6 +4,7 @@ import "./clients.css";
 const clients = [
   ["dayana-transparente.webp", "Dayana Barreto Ateliê Dental"],
   ["foxbit-transparente.webp", "Foxbit Group"],
+  ["unimed-transparente.webp", "Unimed Alto Jacuí/RS"],
   ["luminacril-transparente.webp", "Luminacril Itaim"],
   ["eco-transparente.webp", "ECO Broker"],
   ["musile-transparente.webp", "Musile Records"],
