@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { View, Text, Pressable, StyleSheet } from "react-native";
-import { Header, Presentation, Footer } from "./Home";
+import { Header, Presentation, FAQ, Footer } from "./Home";
 import { kits, reviews } from "./data";
 import Quote from "./Quote";
 
@@ -93,6 +93,7 @@ export default function App() {
         </section>
         <Reviews />
         <Quote kit={kit} setKit={setKit} />
+        <FAQ />
       </main>
       <Footer />
     </>

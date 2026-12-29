@@ -12,8 +12,8 @@ export function Header() {
           <a href="#quem-somos">Quem somos</a>
           <a href="#ofertas">O que oferecemos</a>
           <a href="#processo">Como funciona</a>
-          <a href="#duvidas">Dúvidas</a>
           <a href="#kits">Kits</a>
+          <a href="#duvidas">Dúvidas</a>
         </nav>
         <a className="button" href="#orcamento">
           Solicitar orçamento ↗
@@ -236,50 +236,55 @@ export function Presentation() {
           </li>
         </ol>
       </section>
-      <section className="wrap information questions" id="duvidas">
-        <h2>Perguntas frequentes</h2>
-        <div>
-          <details>
-            <summary>Qual o pedido mínimo?</summary>
-            <p>Para kits personalizados, o pedido mínimo é de 5 unidades.</p>
-          </details>
-          <details>
-            <summary>Como funciona a personalização?</summary>
-            <p>
-              Envie sua marca e indique as peças que deseja personalizar. Você
-              recebe uma prévia para aprovar antes da produção.
-            </p>
-          </details>
-          <details>
-            <summary>Qual o prazo de entrega?</summary>
-            <p>
-              O prazo estimado é de 5 a 10 dias úteis. Confirmamos a data na
-              proposta conforme a quantidade, a personalização e o destino.
-            </p>
-          </details>
-          <details>
-            <summary>Entregam para todo o Brasil?</summary>
-            <p>Sim. Enviamos de Americana, em São Paulo, para todo o Brasil.</p>
-          </details>
-          <details>
-            <summary>Os produtos são exclusivos?</summary>
-            <p>
-              Parte da seleção é exclusiva da Drinkyes. Também podemos montar
-              uma combinação sob medida para a sua empresa.
-            </p>
-          </details>
-          <details>
-            <summary>Emitem nota fiscal?</summary>
-            <p>
-              Informe o CNPJ da sua empresa ao solicitar o orçamento para
-              confirmar os dados de faturamento e a emissão da nota fiscal.
-            </p>
-          </details>
-        </div>
-      </section>
     </>
   );
 }
+export function FAQ() {
+  return (
+    <section className="wrap information questions" id="duvidas">
+      <h2>Perguntas frequentes</h2>
+      <div>
+        <details>
+          <summary>Qual o pedido mínimo?</summary>
+          <p>Para kits personalizados, o pedido mínimo é de 5 unidades.</p>
+        </details>
+        <details>
+          <summary>Como funciona a personalização?</summary>
+          <p>
+            Envie sua marca e indique as peças que deseja personalizar. Você
+            recebe uma prévia para aprovar antes da produção.
+          </p>
+        </details>
+        <details>
+          <summary>Qual o prazo de entrega?</summary>
+          <p>
+            O prazo estimado é de 5 a 10 dias úteis. Confirmamos a data na
+            proposta conforme a quantidade, a personalização e o destino.
+          </p>
+        </details>
+        <details>
+          <summary>Entregam para todo o Brasil?</summary>
+          <p>Sim. Enviamos de Americana, em São Paulo, para todo o Brasil.</p>
+        </details>
+        <details>
+          <summary>Os produtos são exclusivos?</summary>
+          <p>
+            Parte da seleção é exclusiva da Drinkyes. Também podemos montar
+            uma combinação sob medida para a sua empresa.
+          </p>
+        </details>
+        <details>
+          <summary>Emitem nota fiscal?</summary>
+          <p>
+            Informe o CNPJ da sua empresa ao solicitar o orçamento para
+            confirmar os dados de faturamento e a emissão da nota fiscal.
+          </p>
+        </details>
+      </div>
+    </section>
+  );
+}
+
 export function Footer() {
   return (
     <>
