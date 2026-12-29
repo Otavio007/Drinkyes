@@ -37,25 +37,29 @@
 .client > div {
   display: grid;
   place-items: center;
-  background: white;
+  background: transparent;
   height: clamp(85px, 12vw, 170px);
   padding: 8%;
-  border-radius: 8px;
+
   grid-template: 100% / 100%;
 }
-.client .dark-logo {
-  background: #111;
-}
+
 .client img {
   width: 100%;
   height: 100%;
   object-fit: contain;
   min-height: 0;
   min-width: 0;
-  mix-blend-mode: multiply;
+  filter: var(--logo-mask) drop-shadow(0 2px 3px rgb(41 32 19 / 20%));
 }
-.client .dark-logo img {
-  mix-blend-mode: normal;
+.client .light-logo {
+  --logo-mask: url("#client-paper");
+}
+.client .dark-logo {
+  --logo-mask: drop-shadow(0 0 1px rgb(35 28 22 / 90%)) drop-shadow(0 1px 2px rgb(35 28 22 / 55%));
+}
+.client .eco-logo {
+  --logo-mask: url("#client-ink") drop-shadow(0 0 1px rgb(35 28 22 / 95%)) drop-shadow(0 1px 2px rgb(35 28 22 / 55%));
 }
 @keyframes clients-slide {
   0%,
