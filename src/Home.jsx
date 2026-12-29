@@ -27,14 +27,22 @@ export function Presentation() {
     <>
       <h1 style={{ margin: 0 }}>
         <a href="#orcamento" style={{ display: "block" }}>
-          <img
-            src="/assets/kit-cafe.webp"
-            alt="Kit Café personalizado com sua marca — solicitar orçamento"
-            width="1920"
-            height="800"
-            style={{ display: "block", width: "100%", height: "auto" }}
-            fetchPriority="high"
-          />
+          <picture style={{ display: "block" }}>
+            <source
+              media="(max-width: 767px)"
+              srcSet="/assets/kit-cafe-mobile.webp"
+              width="1080"
+              height="1350"
+            />
+            <img
+              src="/assets/kit-cafe.webp"
+              alt="Kit Café personalizado com sua marca — solicitar orçamento"
+              width="1920"
+              height="800"
+              style={{ display: "block", width: "100%", height: "auto" }}
+              fetchPriority="high"
+            />
+          </picture>
         </a>
       </h1>
       <section className="wrap introduction" id="quem-somos">
