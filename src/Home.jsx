@@ -7,7 +7,7 @@ export function Header() {
       {" "}
       <header>
         <a className="brand" href="#inicio">
-          <img src="/assets/black.webp" alt="Drinkyes" />
+          <img src="/assets/drinkyes-topo.webp" alt="Drinkyes" />
         </a>
         <nav aria-label="Principal">
           <a href="#quem-somos">Quem somos</a>
